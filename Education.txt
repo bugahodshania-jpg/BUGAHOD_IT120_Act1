@@ -2,4 +2,7 @@ Elementary School: Tolosa Elementary School
 Year Graduated: 2017
 High School: Cabadbaran City National High School
 Year Graduated: 2023 
+College: Caraga State University - Cabadbaran Campus
+Program: BS Information Technology
+Year level: 3rd Year
 
