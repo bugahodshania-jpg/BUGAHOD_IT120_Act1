@@ -5,3 +5,10 @@ Gender: Female
 Age: 20 years old
 Birthday: January 30, 2005
 Contacts: 0951-461-8653
+Birth of Place: Cabadbaran City, Agusan Del Norte
+Religion: Roman Catholic
+Father’s Name: Ruperto L. Bugahod Jr.
+Occupation: Unemployed
+Mother’s Name: Emmy Lou T. Gultiano
+Occupation: Unemployed
+
